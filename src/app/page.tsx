@@ -69,7 +69,6 @@ export default function Home() {
 
         {/* Footer */}
         <footer className="mt-16 border-t border-zinc-900 pt-6 text-xs text-zinc-500">
-          NextSet for Hevy — Proyecto independiente bajo licencia MIT. No afiliado oficialmente a Hevy.
         </footer>
       </main>
     </div>
